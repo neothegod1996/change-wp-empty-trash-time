@@ -3,8 +3,8 @@ Contributors: carlosmr96
 Donate link: https://www.paypal.me/carlosmr96/5
 Tags: trash, empty, bin, time
 Requires at least: 4.0
-Tested up to: 6.1.1
-Stable tag: 4.3
+Tested up to: 7.2
+Stable tag: 1.0.5
 Requires PHP: 5.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -54,6 +54,10 @@ There is a validation that checks if the input is correct so nothing wrong happe
 
 == Changelog ==
 
+= 1.0.5 =
+* Maintenance candidate: validation, compatibility handling, accessibility, translations and release metadata.
+
+
 = 1.0.4 =
 * Function name changes
 
@@ -75,3 +79,8 @@ This version fixes checking bugs.  Upgrade immediately.
 
 * Allow to select the days that WordPress take to empty trash.
 * Automatically Empty Trash after the numbers of days selected
+== Maintenance notes ==
+
+This version is a maintenance candidate pending validation before publication.
+The matching Disable plugin takes precedence. An explicit wp-config.php constant always takes precedence. Locked controls explain the effective value.
+Changing a positive trash period to zero requires explicit confirmation. Empty or invalid input preserves the previous period.

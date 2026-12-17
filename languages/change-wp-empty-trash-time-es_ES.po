@@ -1,0 +1,23 @@
+msgid ""
+msgstr "Project-Id-Version: Change Empty Trash Time 1.0.5\nLanguage: es_ES\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Change Empty Trash Time"
+msgstr "Cambiar el plazo de vaciado de la papelera"
+
+msgid "Choose a whole number of days. Zero disables the trash and makes subsequent deletions permanent."
+msgstr "Indica un número entero de días. El cero desactiva la papelera y hace que los siguientes borrados sean permanentes."
+
+msgid "Confirm permanent deletion before setting the trash period to zero. The previous setting has been kept."
+msgstr "Confirma el borrado permanente antes de establecer el plazo de papelera en cero. Se ha conservado el ajuste anterior."
+
+msgid "Enter a valid whole number. The previous setting has been kept."
+msgstr "Introduce un número entero válido. Se ha conservado el ajuste anterior."
+
+msgid "I understand that zero disables the trash and makes subsequent deletions permanent."
+msgstr "Entiendo que el cero desactiva la papelera y hace que los siguientes borrados sean permanentes."
+
+msgid "This setting is controlled by wp-config.php or another plugin. Effective value: %s."
+msgstr "Este ajuste está controlado por wp-config.php u otro plugin. Valor efectivo: %s."
+
+msgid "Time to empty trash (in days)"
+msgstr "Plazo de vaciado de la papelera (en días)"

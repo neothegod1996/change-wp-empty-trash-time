@@ -1,0 +1,23 @@
+msgid ""
+msgstr "Project-Id-Version: Change Empty Trash Time 1.0.5\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\n"
+
+msgid "Change Empty Trash Time"
+msgstr ""
+
+msgid "Choose a whole number of days. Zero disables the trash and makes subsequent deletions permanent."
+msgstr ""
+
+msgid "Confirm permanent deletion before setting the trash period to zero. The previous setting has been kept."
+msgstr ""
+
+msgid "Enter a valid whole number. The previous setting has been kept."
+msgstr ""
+
+msgid "I understand that zero disables the trash and makes subsequent deletions permanent."
+msgstr ""
+
+msgid "This setting is controlled by wp-config.php or another plugin. Effective value: %s."
+msgstr ""
+
+msgid "Time to empty trash (in days)"
+msgstr ""

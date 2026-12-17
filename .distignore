@@ -1,0 +1,17 @@
+.git
+.github
+.gitignore
+.gitattributes
+.distignore
+AGENTS.md
+CLAUDE.md
+README.md
+composer.json
+composer.lock
+phpcs.xml*
+phpunit.xml*
+tests
+node_modules
+package.json
+package-lock.json
+vendor

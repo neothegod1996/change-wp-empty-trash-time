@@ -101,6 +101,7 @@ function cmr_cwett_fields_callback( $args ) {
     echo '<input id="cmr_cwett_one" type="number" step="1" min="0" name="cmr_cwett_settings[one]" value="' . esc_attr( $settings['one'] ) . '" aria-describedby="cmr_cwett_help"' . disabled( $locked, true, false ) . ' />';
     echo '<p id="cmr_cwett_help" class="description">' . esc_html__( 'Choose a whole number of days. Zero disables the trash and makes subsequent deletions permanent.', 'change-wp-empty-trash-time' ) . '</p>';
     if ( $locked ) {
+        /* translators: %s: Current effective trash retention period in days. */
         echo '<p class="description">' . esc_html( sprintf( __( 'This setting is controlled by wp-config.php or another plugin. Effective value: %s.', 'change-wp-empty-trash-time' ), (string) constant( 'EMPTY_TRASH_DAYS' ) ) ) . '</p>';
     }
     if ( ! $locked ) {
